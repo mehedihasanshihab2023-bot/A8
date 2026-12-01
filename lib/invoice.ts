@@ -193,7 +193,7 @@ export async function downloadBookingInvoice(booking: Booking, user: User) {
     margin,
     footerY,
   );
-  doc.text("studiospace.vercel.app", pageWidth - margin, footerY, {
+  doc.text("studiospace-one-mauve.vercel.app", pageWidth - margin, footerY, {
     align: "right",
   });
 
