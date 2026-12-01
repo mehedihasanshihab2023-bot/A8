@@ -97,7 +97,7 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Open http://localhost:3000.
+Open http://127.0.0.1:3000.
 
 ### Environment variables
 
